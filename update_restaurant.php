@@ -12,7 +12,8 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
             WHERE restaurant_id=$id";
 
     if ($conn->query($sql) === TRUE) {
-        echo "Restaurant updated successfully!";
+        echo "Restaurant updated successfully! <br>";
+        echo "<a href='view_restaurant.php'>Back to list</a>";
     } else {
         echo "Error updating record: " . $conn->error;
     }
